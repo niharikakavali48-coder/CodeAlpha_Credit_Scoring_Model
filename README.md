@@ -59,7 +59,5 @@ The project includes:
 CodeAlpha_Credit_Scoring_Model/
 │
 ├── credit_scoring.ipynb
-├── german_credit_data.csv
-├── german_credit_preprocessed.csv
 ├── README.md
-└── requirements.txt
+

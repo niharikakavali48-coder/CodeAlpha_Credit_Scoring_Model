@@ -1,5 +1,7 @@
 # Credit Scoring Model
 
+## CodeAlpha Machine Learning Internship — Task 1
+
 ### Project Overview
 
 This project develops a machine learning classification model for predicting creditworthiness using the German Credit dataset.
@@ -59,5 +61,7 @@ The project includes:
 CodeAlpha_Credit_Scoring_Model/
 │
 ├── credit_scoring.ipynb
+├── german_credit_data.csv
+├── german_credit_preprocessed.csv
 ├── README.md
-
+└── requirements.txt
